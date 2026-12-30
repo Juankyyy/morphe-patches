@@ -1,3 +1,9 @@
+## [1.2.1](https://github.com/Juankyyy/morphe-patches/compare/v1.2.0...v1.2.1) (2026-12-30)
+
+### 🐛 Bug Fixes
+
+* update Remote Mouse patches for 5.322 ([aff3940](https://github.com/Juankyyy/morphe-patches/commit/aff3940b991ab6703e9519ad573c86f121359e02))
+
 ## [1.2.1-dev.1](https://github.com/Juankyyy/morphe-patches/compare/v1.2.0...v1.2.1-dev.1) (2026-12-30)
 
 ### 🐛 Bug Fixes
