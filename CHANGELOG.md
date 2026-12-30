@@ -1,3 +1,9 @@
+## [1.2.2](https://github.com/Juankyyy/morphe-patches/compare/v1.2.1...v1.2.2) (2026-12-30)
+
+### 🐛 Bug Fixes
+
+* update WaterMinder patches for 5.12 ([0c0be55](https://github.com/Juankyyy/morphe-patches/commit/0c0be55c5020c4901bfc0bd73132f63523db67eb))
+
 ## [1.2.2-dev.1](https://github.com/Juankyyy/morphe-patches/compare/v1.2.1...v1.2.2-dev.1) (2026-12-30)
 
 ### 🐛 Bug Fixes
